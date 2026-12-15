@@ -1,4 +1,4 @@
-{% set version = "10.49" %}
+{% set version = "10.50" %}
 
 {% set sover_posix = "3.0.9" %}
 {% set sover_posix_major = sover_posix.split(".")[0] %}
@@ -11,7 +11,7 @@ package:
 
 source:
   - url: https://github.com/PCRE2Project/pcre2/archive/refs/tags/pcre2-{{ version }}.tar.gz
-    sha256: 69d04dcddcf9e038aeae8f58b0c07ee5e08abb835ee8daa2bd6acee433dc112c
+    sha256: e994bcb8c6018f60becc19d381d394758733815a130356e7e45085ed545de93b
   - url: https://github.com/zherczeg/sljit/archive/45f910b78c6605ebf5b53d3ec7cb00f2312fe417.tar.gz
     sha256: ea5a6fb45e050f813f070ecaa098fe0389068beea61ac7dce5410a0c642ccfa3
     folder: deps/sljit
