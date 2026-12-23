@@ -1,8 +1,8 @@
-{% set version = "10.49" %}
+{% set version = "10.50" %}
 
-{% set sover_posix = "3.0.9" %}
+{% set sover_posix = "3.0.10" %}
 {% set sover_posix_major = sover_posix.split(".")[0] %}
-{% set sover = "0.16.1" %}
+{% set sover = "0.17.0" %}
 {% set sover_major = sover.split(".")[0] %}
 
 package:
@@ -11,9 +11,9 @@ package:
 
 source:
   - url: https://github.com/PCRE2Project/pcre2/archive/refs/tags/pcre2-{{ version }}.tar.gz
-    sha256: 69d04dcddcf9e038aeae8f58b0c07ee5e08abb835ee8daa2bd6acee433dc112c
-  - url: https://github.com/zherczeg/sljit/archive/45f910b78c6605ebf5b53d3ec7cb00f2312fe417.tar.gz
-    sha256: ea5a6fb45e050f813f070ecaa098fe0389068beea61ac7dce5410a0c642ccfa3
+    sha256: e994bcb8c6018f60becc19d381d394758733815a130356e7e45085ed545de93b
+  - url: https://github.com/zherczeg/sljit/archive/23d64b71b8f5fa51d774a01459770f7e1b68d371.tar.gz
+    sha256: f1c572036b627efbbdedf1373eb8eb5fe2d39c34fd85255a6fdae0437cb051f0
     folder: deps/sljit
 
 build:
@@ -160,7 +160,7 @@ about:
   home: http://www.pcre.org/
   license: BSD-3-Clause
   license_family: BSD
-  license_file: COPYING
+  license_file: LICENCE.md
   summary: Regular expression pattern matching using Perl 5 syntax and semantics.
   description: |
     The PCRE library is a set of functions that implement regular expression pattern matching
